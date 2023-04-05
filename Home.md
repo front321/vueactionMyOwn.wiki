@@ -11,8 +11,8 @@
 
 ![image](https://user-images.githubusercontent.com/15632053/230032529-713a4dd7-77d1-4f71-9fdd-936ff7c5f25c.png)
 3、查看vue-cli脚手架版本
-`D:\ceshi>npx vue -V
+```D:\ceshi>npx vue -V
 npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
-@vue/cli 4.5.15`
+@vue/cli 4.5.15```
 
 项目创建
