@@ -20,4 +20,16 @@ npm WARN config global `--global`, `--local` are deprecated. Use `--location=glo
 ```
 ![image](https://user-images.githubusercontent.com/15632053/230036656-12e588f8-fefb-487e-8cc2-abed2702454b.png)
 
-项目创建
+4、创建项目
+
+```
+D:\ceshi>npx vue create project-v2
+```
+![image](https://user-images.githubusercontent.com/15632053/230039950-24415d1d-fa00-48cf-9497-c6fddefbd37d.png)
+
+选择vue版本
+这里选择vue2
+![image](https://user-images.githubusercontent.com/15632053/230040344-e764a22b-5e19-447f-bebf-b5295ed22763.png)
+![image](https://user-images.githubusercontent.com/15632053/230040538-83273107-836d-4bbe-977d-87e6bb556b99.png)
+![image](https://user-images.githubusercontent.com/15632053/230041047-cdbf74ee-c7f5-4327-b36f-673e6543ba1e.png)
+
