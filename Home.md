@@ -34,3 +34,33 @@ D:\ceshi>npx vue create project-v2
 ![image](https://user-images.githubusercontent.com/15632053/230040538-83273107-836d-4bbe-977d-87e6bb556b99.png)
 ![image](https://user-images.githubusercontent.com/15632053/230041047-cdbf74ee-c7f5-4327-b36f-673e6543ba1e.png)
 
+项目改造
+
+使用yarn serve启动项目
+![image](https://user-images.githubusercontent.com/15632053/230081161-16e48b6c-7021-48ca-8d8c-ec0c145f01e7.png)
+启动后项目默认是不会被自动打开的，所以才需要在工程里创建vue.config.js并添加相关配置，
+
+在工程里创建vue.config.js文件，
+![image](https://user-images.githubusercontent.com/15632053/230080382-3ddb7acd-1ee2-46e6-b9e8-a28e64993877.png)
+文件内容如下：
+```
+module.exports = {
+    devServer: {
+        open: true
+    }
+}
+```
+ElementUI使用
+vue2搭配elementui使用，vue3一般搭配element plus使用。
+安装element-ui
+
+![image](https://user-images.githubusercontent.com/15632053/230085415-52c09efa-282f-434d-817a-089218fa96cf.png)
+
+
+以上是全部引入element ui的做法，下面看下按需引入
+
+![image](https://user-images.githubusercontent.com/15632053/230090854-9e962ff7-39b4-4836-a2bc-e01fc8b8e682.png)
+
+![image](https://user-images.githubusercontent.com/15632053/230090953-e38df4ed-aea2-4a2a-b12b-a04970b93dad.png)
+
+
