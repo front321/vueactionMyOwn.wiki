@@ -18,5 +18,6 @@ D:\ceshi>npx vue -V
 npm WARN config global `--global`, `--local` are deprecated. Use `--location=global` instead.
 @vue/cli 4.5.15
 ```
+![image](https://user-images.githubusercontent.com/15632053/230036656-12e588f8-fefb-487e-8cc2-abed2702454b.png)
 
 项目创建
