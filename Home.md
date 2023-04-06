@@ -114,3 +114,23 @@ PS D:\ceshi\project-v2> npm i sass-loader@7 node-sass@4 -S  出问题了
 ```
 
 ![image](https://user-images.githubusercontent.com/15632053/230278888-f66ff550-ee8f-48a7-909e-638980346e98.png)
+
+报错：
+```
+PS D:\ceshi\project-v2> npm i sass-loader@7 node-sass@4 -S
+npm WARN read-shrinkwrap This version of npm is compatible with lockfileVersion@1, but package-lock.json was generated for lockfileVersion@2. I'll try to do my best with it!
+npm WARN deprecated tar@2.2.2: This version of tar is no longer supported, and will not receive security updates. Please upgrade asap.
+npm WARN deprecated fsevents@1.2.13: fsevents 1 will break on node v14+ and could be using insecure binaries. Upgrade to fsevents 2.
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@~2.3.2 (node_modules\watchpack\node_modules\chokidar\node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@2.3.2: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+
+npm ERR! code EBADPLATFORM
+npm ERR! notsup Unsupported platform for fsevents@1.2.13: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+npm ERR! notsup Valid OS:    darwin
+npm ERR! notsup Valid Arch:  any
+npm ERR! notsup Actual OS:   win32
+npm ERR! notsup Actual Arch: x64
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\Administrator\AppData\Roaming\npm-cache\_logs\2023-04-06T05_43_55_904Z-debug.log
+```
