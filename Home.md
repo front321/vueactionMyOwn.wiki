@@ -105,3 +105,12 @@ Vue.use(Tag)
 ```
 import './plugins/element.js'
 ```
+
+CSS预处理器
+在项目中使用CSS预处理器Sass（Scss）
+安装
+```
+PS D:\ceshi\project-v2> npm i sass-loader@7 node-sass@4 -S  出问题了
+```
+
+![image](https://user-images.githubusercontent.com/15632053/230278888-f66ff550-ee8f-48a7-909e-638980346e98.png)
