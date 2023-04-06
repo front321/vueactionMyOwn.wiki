@@ -69,4 +69,26 @@ PS D:\ceshi\project-v2> npm install babel-plugin-component -D
 
 ![image](https://user-images.githubusercontent.com/15632053/230273677-ceb59b5a-0c51-4210-8a39-b831431c4d74.png)
 
+修改babel.config.js文件的内容，在其中添加如下内容
+```
+"plugins": [
+    [
+      "component",
+      {
+        "libraryName": "element-ui",
+        "styleLibraryName": "theme-chalk"
+      }
+    ]
+  ]
+```
+并在main.js中添加如下代码：
+```
+import {Button} from 'element-ui'
 
+Vue.use(Button)
+```
+此时刷新页面可能会得到如下效果：
+
+![image](https://user-images.githubusercontent.com/15632053/230274758-a6ba9d80-44c3-448f-a987-ab41826eea46.png)
+
+即没有css样式，解决此问题只需重启项目就可以了。
