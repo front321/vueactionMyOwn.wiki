@@ -134,3 +134,26 @@ npm ERR! notsup Actual Arch: x64
 npm ERR! A complete log of this run can be found in:
 npm ERR!     C:\Users\Administrator\AppData\Roaming\npm-cache\_logs\2023-04-06T05_43_55_904Z-debug.log
 ```
+解决方案:
+1、删除package-lock.json后,重新npm install就好了
+2、也有说执行npm audit fix --force后,npm install就好了,未测试
+
+安装Sass（CSS预处理器）时一直报错，解决不了
+```
+gyp verb could not find "python". checking python launcher
+gyp verb could not find "python". guessing location
+gyp verb ensuring that file exists: C:\Python27\python.exe
+gyp ERR! configure error
+gyp ERR! stack Error: Can't find Python executable "python", you can set the PYTHON env variable.
+gyp ERR! stack     at PythonFinder.failNoPython (D:\ceshi\project-v2\node_modules\node-gyp\lib\configure.js:484:19)
+gyp ERR! stack     at PythonFinder.<anonymous> (D:\ceshi\project-v2\node_modules\node-gyp\lib\configure.js:509:16)
+gyp ERR! stack     at callback (D:\ceshi\project-v2\node_modules\graceful-fs\polyfills.js:306:20)
+gyp ERR! stack     at FSReqCallback.oncomplete (fs.js:168:21)
+gyp ERR! System Windows_NT 10.0.22000
+gyp ERR! command "C:\\Program Files\\nodejs\\node.exe" "D:\\ceshi\\project-v2\\node_modules\\node-gyp\\bin\\node-gyp.js" "rebuild" "--verbose" "--libsass_ext=" "--libsass_cflags=" "--libsass_ldflags=" "--libsass_library="
+gyp ERR! cwd D:\ceshi\project-v2\node_modules\node-sass
+gyp ERR! node -v v12.22.12
+gyp ERR! node-gyp -v v3.8.0
+gyp ERR! not ok
+Build failed with error code: 1
+```
