@@ -63,6 +63,10 @@ vue2搭配elementui使用，vue3一般搭配element plus使用。
 
 ![image](https://user-images.githubusercontent.com/15632053/230090953-e38df4ed-aea2-4a2a-b12b-a04970b93dad.png)
 
+```
+PS D:\ceshi\project-v2> npm install babel-plugin-component -D
+```
+
 ![image](https://user-images.githubusercontent.com/15632053/230273677-ceb59b5a-0c51-4210-8a39-b831431c4d74.png)
 
 
