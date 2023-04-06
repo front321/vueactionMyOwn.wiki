@@ -81,7 +81,7 @@ PS D:\ceshi\project-v2> npm install babel-plugin-component -D
     ]
   ]
 ```
-并在main.js中添加如下代码：
+并在main.js中添加如下代码（如果只是使用Button的话）：
 ```
 import {Button} from 'element-ui'
 
@@ -92,3 +92,16 @@ Vue.use(Button)
 ![image](https://user-images.githubusercontent.com/15632053/230274758-a6ba9d80-44c3-448f-a987-ab41826eea46.png)
 
 即没有css样式，解决此问题只需重启项目就可以了。
+模块化的思想
+在src下新建plugins目录，在其内建element.js文件，并写入如下内容：
+```
+import Vue from 'vue'
+import {Button, Tag} from 'element-ui'
+
+Vue.use(Button)
+Vue.use(Tag)
+```
+此时在main.js中写入如下引用语句就能实现使用Button和Tag的效果：
+```
+import './plugins/element.js'
+```
