@@ -209,3 +209,24 @@ npm WARN read-shrinkwrap This version of npm is compatible with lockfileVersion@
 css样式被重置后，我们在此基础上修改样式会比较舒心。
 
 图标库安装使用
+
+```
+PS D:\ceshi\project-v2> npm i -D font-awesome
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.2.13 (node_modules\chokidar\node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.2.13: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@2.3.2 (node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@2.3.2: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})     
+
++ font-awesome@4.7.0
+added 1 package from 5 contributors in 9.63s
+
+123 packages are looking for funding
+  run `npm fund` for details
+```
+使用字体库的例子：
+```
+<i class="fa fa-user"></i>
+```
+效果如下：
+![image](https://user-images.githubusercontent.com/15632053/230730595-12f48992-d68c-49ea-924d-4b13cd1dd6be.png)
+
