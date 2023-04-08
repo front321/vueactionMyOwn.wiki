@@ -157,3 +157,36 @@ gyp ERR! node-gyp -v v3.8.0
 gyp ERR! not ok
 Build failed with error code: 1
 ```
+照着[npm - "Can't find Python executable "python", you can set the PYTHON env variable."](https://stackoverflow.com/questions/34372618/npm-cant-find-python-executable-python-you-can-set-the-python-env-variabl)说的做了一遍，也未能解决我的问题。无奈之下，安装了exe版的python，才解决了我的问题：
+```
+PS D:\ceshi\project-v2> npm i sass-loader@7 node-sass@4 -S         
+npm WARN deprecated tar@2.2.2: This version of tar is no longer supported, and will not receive security updates. Please upgrade asap.
+
+> node-sass@4.14.1 install D:\ceshi\project-v2\node_modules\node-sass
+> node scripts/install.js
+
+Cached binary found at C:\Users\Administrator\AppData\Roaming\npm-cache\node-sass\4.14.1\win32-x64-72_binding.node
+
+> node-sass@4.14.1 postinstall D:\ceshi\project-v2\node_modules\node-sass
+> node scripts/build.js
+
+Binary found at D:\ceshi\project-v2\node_modules\node-sass\vendor\win32-x64-72\binding.node
+Testing binary
+Binary is fine
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.2.13 (node_modules\chokidar\node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.2.13: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@2.3.2 (node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@2.3.2: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+
++ node-sass@4.14.1
++ sass-loader@7.3.1
+updated 2 packages in 6.964s
+
+118 packages are looking for funding
+  run `npm fund` for details
+
+PS D:\ceshi\project-v2> 
+```
+记录下大家的言论：
+
+![image](https://user-images.githubusercontent.com/15632053/230399864-bd52d283-8fd7-4fbc-8c06-2d75fbfd219f.png)
