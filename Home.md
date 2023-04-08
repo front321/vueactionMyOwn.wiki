@@ -230,3 +230,5 @@ added 1 package from 5 contributors in 9.63s
 效果如下：
 ![image](https://user-images.githubusercontent.com/15632053/230730595-12f48992-d68c-49ea-924d-4b13cd1dd6be.png)
 
+我还通过chatgpt问了一下，为啥vue中i标签不是斜体的效果：
+![image](https://user-images.githubusercontent.com/15632053/230730762-8b46017e-6011-44a5-b725-7f54dd0164b4.png)
