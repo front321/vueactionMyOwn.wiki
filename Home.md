@@ -190,3 +190,11 @@ PS D:\ceshi\project-v2>
 记录下大家的言论：
 
 ![image](https://user-images.githubusercontent.com/15632053/230399864-bd52d283-8fd7-4fbc-8c06-2d75fbfd219f.png)
+
+less使用初体验
+
+```
+PS D:\ceshi\project-v2> npm i less@3 less-loader@7 -S
+npm WARN read-shrinkwrap This version of npm is compatible with lockfileVersion@1, but package-lock.json was generated for lockfileVersion@2. I'll try to do my best with it!
+```
+
