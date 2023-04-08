@@ -197,4 +197,13 @@ less使用初体验
 PS D:\ceshi\project-v2> npm i less@3 less-loader@7 -S
 npm WARN read-shrinkwrap This version of npm is compatible with lockfileVersion@1, but package-lock.json was generated for lockfileVersion@2. I'll try to do my best with it!
 ```
-
+使用
+```
+<style lang="less"></style>
+```
+使用reset.css
+任何一个项目都需要做样式重置，这里我们使用官方的样式重置内容，如果需要补充可以自己手动添加。官网：[https://meyerweb.com/eric/tools/css/reset/]。我们把代码复制下来放在项目中新建的reset.css文件中，然后再app.vue的style中进行引入使用：
+```
+@import url('./assets/css/reset.css')
+```
+css样式被重置后，我们在此基础上修改样式会比较舒心。
