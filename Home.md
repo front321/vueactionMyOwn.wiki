@@ -232,3 +232,33 @@ added 1 package from 5 contributors in 9.63s
 
 我还通过chatgpt问了一下，为啥vue中i标签不是斜体的效果：
 ![image](https://user-images.githubusercontent.com/15632053/230730762-8b46017e-6011-44a5-b725-7f54dd0164b4.png)
+
+axios和路由的安装使用
+
+```
+PS D:\ceshi\project-v2> npm i axios -S
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@2.3.2 (node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@2.3.2: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.2.13 (node_modules\chokidar\node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.2.13: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+
++ axios@1.3.5
+added 3 packages from 16 contributors in 9.662s
+
+123 packages are looking for funding
+  run `npm fund` for details
+```
+vue2建议使用vur-router的3版本
+```
+PS D:\ceshi\project-v2> npm i vue-router@3.5.3 -S
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.2.13 (node_modules\chokidar\node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.2.13: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})    
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@2.3.2 (node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@2.3.2: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})     
+
++ vue-router@3.5.3
+removed 1 package and updated 1 package in 5.038s
+
+123 packages are looking for funding
+  run `npm fund` for details
+```
