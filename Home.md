@@ -262,3 +262,62 @@ removed 1 package and updated 1 package in 5.038s
 123 packages are looking for funding
   run `npm fund` for details
 ```
+
+在src下建router目录，在里面建index.js文件，
+
+![image](https://user-images.githubusercontent.com/15632053/232505829-6e01da73-a55c-4087-9885-e12bbb7b8fc3.png)
+
+并在index.js中写入如下内容：
+
+```
+import Vue from 'vue'
+import Router from 'vue-router'
+import Home from '../components/Home.vue'
+
+Vue.use(Router)
+
+export default new Router({
+    routes: [
+        {
+            path: '/home',
+            component: Home
+        }
+    ],
+    mode: 'history'
+})
+```
+弹幕中有人说import Vue ...和import Router...应该形成肌肉记忆。
+然后在main.js中import router from './router'，注意这样写已经能够导入目标目录下的index.js文件了，其中道理可自行搜索；然后写进new Vue中，如下：
+
+![image](https://user-images.githubusercontent.com/15632053/232513814-caea8fdd-c993-449b-b8ca-76c2a6b8269f.png)
+
+接下来改造App.vue，改造后的内容如下，其实就是开始使用router-view了，
+```
+<template>
+  <div id="app">
+    <router-view></router-view>
+  </div>
+</template>
+
+<script>
+
+export default {
+  
+}
+</script>
+
+<style lang="scss">
+@import url('./assets/css/reset.css');
+#app {
+  font-family: Avenir, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 60px;
+}
+</style>
+```
+紧接着访问localhost:8080/home就有结果了：
+
+![image](https://user-images.githubusercontent.com/15632053/232514845-207ab7c6-9948-43d8-b06c-7d6d001dbdba.png)
