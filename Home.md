@@ -321,3 +321,8 @@ export default {
 紧接着访问localhost:8080/home就有结果了：
 
 ![image](https://user-images.githubusercontent.com/15632053/232514845-207ab7c6-9948-43d8-b06c-7d6d001dbdba.png)
+
+路由懒加载和异步组件
+
+登录页面简单验证
+侧重点表单校验、正则校验、方法封装
