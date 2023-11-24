@@ -37,7 +37,9 @@ D:\ceshi>npx vue create project-v2
 项目改造
 
 使用yarn serve启动项目
+
 ![image](https://user-images.githubusercontent.com/15632053/230081161-16e48b6c-7021-48ca-8d8c-ec0c145f01e7.png)
+
 启动后项目默认是不会被自动打开的，所以才需要在工程里创建vue.config.js并添加相关配置，
 
 在工程里创建vue.config.js文件，
@@ -50,6 +52,13 @@ module.exports = {
     }
 }
 ```
+
+项目结构说明
+当前项目使用了4.5.15版本的vue-cli，创建出来的项目结构如下，如果是旧版本的脚手架创建出的项目结构可能不太一样：
+
+![image](https://github.com/front321/vueactionMyOwn/assets/15632053/5be5c95e-e3ff-4528-8588-27a958afc0ea)
+
+
 ElementUI使用
 vue2搭配elementui使用，vue3一般搭配element plus使用。
 安装element-ui
