@@ -54,6 +54,7 @@ module.exports = {
 ```
 
 项目结构说明
+
 当前项目使用了4.5.15版本的vue-cli，创建出来的项目结构如下，如果是旧版本的脚手架创建出的项目结构可能不太一样：
 
 ![image](https://github.com/front321/vueactionMyOwn/assets/15632053/5be5c95e-e3ff-4528-8588-27a958afc0ea)
