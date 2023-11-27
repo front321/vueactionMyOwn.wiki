@@ -214,6 +214,7 @@ npm WARN read-shrinkwrap This version of npm is compatible with lockfileVersion@
 <style lang="less"></style>
 ```
 使用reset.css
+
 任何一个项目都需要做样式重置，这里我们使用官方的样式重置内容，如果需要补充可以自己手动添加。官网：[https://meyerweb.com/eric/tools/css/reset/]。我们把代码复制下来放在项目中新建的reset.css文件中，然后再app.vue的style中进行引入使用：
 ```
 @import url('./assets/css/reset.css')
