@@ -375,7 +375,7 @@ export default {
 ```
 这样，在启动时会报错，error  'form' is defined but never used  no-unused-vars，为什么呢，这是 ESLint 提供的代码静态分析工具的警告信息。它表示你在代码中声明了变量 form，但是在后续的代码中没有使用到该变量。
 
-解决办法有两个：
+解决办法有三个：
 
 办法一：如果确实用不到该变量，将其移除即可，或者在方法体内把它使用起来。
 
