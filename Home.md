@@ -338,4 +338,55 @@ export default {
 路由懒加载和异步组件
 
 登录页面简单验证
+
 侧重点表单校验、正则校验、方法封装
+
+记录一个问题。由于初版是手工触发表单验证，在登录那个地方代码是这样写的：
+```
+<el-form-item>
+  <el-button type="primary" @click="login(form)">登录</el-button>
+</el-form-item>
+```
+即给登录触发的函数传了一个参数，这个函数在script中是这样的：
+```
+<script>
+export default {
+    data() {
+        return {
+            form: {
+                username: '',
+                password: ''
+            }
+        }
+    },
+    methods: {
+        login(form) {
+            this.$refs["form"].validate((valid) => {
+                if (valid) {
+                    console.log(this.form)
+                } else {
+                    console.error(this.form)
+                }
+            })
+        }
+    }
+}
+</script>
+```
+这样，在启动时会报错，error  'form' is defined but never used  no-unused-vars，为什么呢，这是 ESLint 提供的代码静态分析工具的警告信息。它表示你在代码中声明了变量 form，但是在后续的代码中没有使用到该变量。
+
+解决办法有两个：
+
+办法一：如果确实用不到该变量，将其移除即可，或者在方法体内把它使用起来。
+
+办法二：在packege.json文件的eslintConfig模块中，为rules配置no-unused-vars属性并且值为off，该方法不推荐。因为ESLint的目的是帮助开发者发现潜在的问题和维护代码的一致性和可读性。它可以根据预定义的规则对代码进行静态分析，并给出相应的警告或错误。在开发过程中，你可以根据自己的需求和项目规范来配置和使用 ESLint。
+
+![image](https://github.com/front321/vueactionMyOwn/assets/15632053/4ce72526-2144-4e29-a3a9-d45767b8c347)
+
+方法三：在定义了却未使用的变量上添加下面一行注释，
+
+```
+// eslint-disable-next-line no-unused-vars
+或
+// eslint-disable-next-line
+```
