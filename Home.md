@@ -337,7 +337,7 @@ export default {
 
 路由懒加载和异步组件
 
-登录页面简单验证
+**登录页面简单验证**
 
 侧重点表单校验、正则校验、方法封装
 
@@ -389,4 +389,17 @@ export default {
 // eslint-disable-next-line no-unused-vars
 或
 // eslint-disable-next-line
+```
+**登录页进阶验证**
+
+Message的使用
+
+在做简单登录页时使用了Message组件，刷新页面发现一直有个消息提示框，如下：
+
+![456529e0598fd40538737174d85ca80](https://github.com/front321/vueactionMyOwn/assets/15632053/d207136e-da07-4d0b-85a3-65071730bb11)
+
+原因是对Message的使用不对，import之后应该按如下方式把组件注册到Vue实例的原型链上
+
+```
+Vue.prototype.$message = Message;
 ```
