@@ -403,3 +403,13 @@ Message的使用
 ```
 Vue.prototype.$message = Message;
 ```
+
+登录校验进阶版
+
+如果要在输入框前都加必填星号，如下：
+
+![image](https://github.com/front321/vueactionMyOwn/assets/15632053/249ea6fb-9048-4937-abd2-68656a7ca5c4)
+
+代码中的required: true还是加上吧，如下：
+
+![image](https://github.com/front321/vueactionMyOwn/assets/15632053/fc82d44e-3cf7-46df-a761-31bddc139530)
