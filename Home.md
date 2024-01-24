@@ -413,3 +413,17 @@ Vue.prototype.$message = Message;
 代码中的required: true还是加上吧，如下：
 
 ![image](https://github.com/front321/vueactionMyOwn/assets/15632053/fc82d44e-3cf7-46df-a761-31bddc139530)
+
+
+**记录一次创建项目报错的解决过程**
+
+当创建 Vue 项目时，使用 npx vue create 命令报错 certificate has expired，并且发现之前的镜像地址可能已经无效。尝试修改全局的 npm registry 镜像地址为 https://registry.npmmirror.com，但发现创建项目时依然使用的是 https://registry.npm.taobao.org 镜像。经过排查，发现问题出在用户目录下的 .vuerc 文件中的配置。
+
+解决问题的步骤如下：
+
+尝试修改全局的 npm registry 镜像地址为 https://registry.npmmirror.com，使用命令 npm config set registry https://registry.npmmirror.com 进行设置。
+确认镜像地址已成功修改为 https://registry.npmjs.org/，通过运行 npm config get registry 命令进行验证。
+仍然遇到错误，发现存在另一个配置导致问题。在用户目录下的 .vuerc 文件中，发现属性 "useTaobaoRegistry": true，将其值修改为 false。
+保存文件并重新尝试创建项目，这次成功创建了项目。
+
+总结：在解决问题的过程中，通过修改全局的 npm registry 镜像地址和修正用户目录下的 .vuerc 文件中的配置，成功解决了使用 npx vue create 命令创建项目时的错误。这个经验提醒我们在处理类似问题时应该注意全局配置和用户配置文件的影响，以及各个配置项的优先级。
