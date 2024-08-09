@@ -345,7 +345,7 @@ export default {
 
 侧重点表单校验、正则校验、方法封装
 
-记录一个问题。由于初版是手工触发表单验证，在登录那个地方代码是这样写的：
+记录一个问题。由于初版是手工触发表单验证（即点击登录时才触发），在登录那个地方代码是这样写的：
 ```
 <el-form-item>
   <el-button type="primary" @click="login(form)">登录</el-button>
