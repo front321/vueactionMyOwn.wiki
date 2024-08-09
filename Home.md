@@ -752,4 +752,47 @@ export default {
 
 js方法封装
 
-学习模块化思想，将散落在vue组件中的逻辑封装成js文件中的方法，然后再vue组件中import而后进行使用。
+学习模块化思想，将散落在vue组件中的逻辑封装成js文件中的方法，然后再vue组件中import而后进行使用。在import时介绍了一种新导入模块里内容的方法——@导入。
+别名导入  @通常在项目中被配置为指定src目录的别名，这意味着可以使用@来简化导入路径，避免使用相对路径。示例：
+```
+import {setToken} from '@/utils/setToken.js'
+```
+这里的@代表项目的src目录，因此这个导入实际上是从src/utils/setToken.js文件导入的。
+
+相对导入  '../'是相对路径。表示向上移动一个目录，使用相对路径时，路径是基于当前文件的位置。示例：
+```
+import {setToken} from '../utils/setToken.js'
+```
+这里的../表示从当前文件所在目录的上一级目录中查找utils/setToken.js文件。
+
+可读性和维护性
+
+可读性
+
+使用 `@` 别名可以提高代码的可读性，尤其是在深层嵌套的目录结构中。相对路径可能会变得复杂且难以理解，尤其是当文件结构发生变化时。
+
+维护性
+
+使用 `@` 别名可以减少因文件移动而导致的导入路径错误。当你移动文件时，相对路径可能需要更新，而使用别名则不需要。
+
+配置
+
+`@` 别名的配置
+在 Vue 项目中，通常在 `vue.config.js` 或 Webpack 配置文件中配置 `@` 别名。例如：
+
+```javascript
+const path = require('path');
+module.exports = {
+  configureWebpack: {
+    resolve: {
+      alias: {
+        '@': path.resolve(__dirname, 'src')
+      }
+    }
+  }
+};
+```
+
+相对路径
+
+相对路径不需要额外配置，JavaScript 默认支持相对路径导入。
