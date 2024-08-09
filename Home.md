@@ -572,6 +572,73 @@ export default {
 </style>
 ```
 
+关于label-position的写法
+
+在 Vue 中使用 Element UI 的 el-form 组件时，:label-position="'right'" 和 label-position="right" 这两种写法之间的主要区别在于它们的绑定方式。
+
+主要区别
+:label-position="'right'":
+这是一个动态绑定的写法。前面的冒号 : 表示这个属性的值是一个 JavaScript 表达式。在这种情况下，'right' 是一个字符串字面量，表示标签位置为右侧。
+这种写法通常用于需要根据组件的状态或数据动态改变属性值的场景。
+label-position="right":
+这是一个静态绑定的写法。没有冒号，表示这个属性的值是一个静态字符串，直接赋值为 right。
+这种写法适用于不需要动态变化的情况，直接指定标签的位置。
+
+使用场景
+
+如果你希望在某些条件下改变标签的位置，例如根据用户的设置或其他状态来调整布局，可以使用动态绑定的写法 :label-position="'right'"。
+如果标签位置是固定的，且不需要根据任何条件变化，使用静态绑定 label-position="right" 更为简单直接。
+
+动态绑定实例
+
+```
+<template>
+  <el-form :label-position="labelPosition" :model="formData">
+    <el-form-item label="用户名">
+      <el-input v-model="formData.username"></el-input>
+    </el-form-item>
+  </el-form>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      labelPosition: 'right', // 可以根据条件动态改变
+      formData: {
+        username: ''
+      }
+    };
+  }
+};
+</script>
+
+```
+
+静态绑定示例
+
+```
+<template>
+  <el-form label-position="right" :model="formData">
+    <el-form-item label="用户名">
+      <el-input v-model="formData.username"></el-input>
+    </el-form-item>
+  </el-form>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      formData: {
+        username: ''
+      }
+    };
+  }
+};
+</script>
+```
+
 登录校验进阶版
 
 如果要在输入框前都加必填星号，如下：
