@@ -662,3 +662,38 @@ export default {
 保存文件并重新尝试创建项目，这次成功创建了项目。
 
 总结：在解决问题的过程中，通过修改全局的 npm registry 镜像地址和修正用户目录下的 .vuerc 文件中的配置，成功解决了使用 npx vue create 命令创建项目时的错误。这个经验提醒我们在处理类似问题时应该注意全局配置和用户配置文件的影响，以及各个配置项的优先级。
+
+开启调试
+
+在package.json的eslintConfig中添加"no-debugger": "off"，
+
+```
+"eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/essential",
+      "eslint:recommended"
+    ],
+    "parserOptions": {
+      "parser": "babel-eslint"
+    },
+    "rules": {
+      "no-debugger": "off"
+    }
+  },
+```
+在vue.config.js中添加configureWebpack: {devtool:"source map"}
+```
+module.exports = {
+    devServer: {
+        open: true,
+        port: 3000
+    },
+    configureWebpack: {
+        devtool:"source map"
+    }
+}
+```
