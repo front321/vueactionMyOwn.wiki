@@ -104,7 +104,9 @@ Vue.use(Button)
 ![image](https://user-images.githubusercontent.com/15632053/230274758-a6ba9d80-44c3-448f-a987-ab41826eea46.png)
 
 即没有css样式，解决此问题只需重启项目就可以了。
+
 模块化的思想
+
 在src下新建plugins目录，在其内建element.js文件，并写入如下内容：
 ```
 import Vue from 'vue'
