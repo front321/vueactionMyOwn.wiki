@@ -408,6 +408,170 @@ Message的使用
 Vue.prototype.$message = Message;
 ```
 
+关于对齐方式
+
+通过设置 label-position 属性可以改变表单域标签的位置，可选值为 top、left，当设为 top 时标签会置于表单域的顶部。
+
+![image](https://github.com/user-attachments/assets/e131a0fe-59dd-4bc4-809c-2a5bfebe97fd)
+![image](https://github.com/user-attachments/assets/356c2510-395e-45ea-8686-b4beb1b4c022)
+
+对应的源码：
+```
+<template>
+    <div class="login">
+        <el-card class="box-card">
+            <div slot="header" class="clearfix">
+                <span>通用后台管理系统</span>
+            </div>
+
+            <el-form
+            :label-position="labelPosition"
+            label-width="150px"
+            :model="form"
+            ref="form"
+            >
+                <el-form-item label="用户名" prop="username">
+                    <el-input v-model="form.username"></el-input>
+                </el-form-item>
+
+                <el-form-item label="密码" prop="password">
+                    <el-input type="password" v-model="form.password"></el-input>
+                </el-form-item>
+
+                <el-form-item label="电子邮箱地址">
+                    <el-input v-model="form.email"></el-input>
+                </el-form-item>
+
+                <el-form-item>
+                    <el-button type="primary" @click="login()">登录</el-button>
+                </el-form-item>
+            </el-form>
+
+        </el-card>
+    </div>
+</template>
+
+<script>
+export default {
+    //data() {
+        // const validateUsername = (rule, value, callback) => {
+        //     //用户名由字母（大小写）、数字、下划线和短横线组成，长度在4到16个字符之间
+        //     const pattern = /^[a-zA-Z0-9_-]{4,16}$/;
+        //     if (value === "") {
+        //         callback(new Error("请输入用户名"));
+        //     } else if (!pattern.test(value)){
+        //         callback(new Error("用户名由字母（大小写）、数字、下划线和短横线组成，长度在4到16个字符之间"));
+        //     } else {
+        //         callback();
+        //     }
+        // };
+
+        // const validatePassword = (rule, value, callback) => {
+        //     //密码至少包含一个小写字母、一个大写字母和一个数字，长度至少为8个字符
+        //     const pattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[a-zA-Z\d]{8,}$/;
+        //     if (value === "") {
+        //         callback(new Error("请输入密码"));
+        //     } else if (!pattern.test(value)) {
+        //         callback(new Error("密码至少包含一个小写字母、一个大写字母和一个数字，长度至少为8个字符"));
+        //     } else {
+        //         callback();
+        //     }
+        // };
+        data() {
+        return {
+            labelPosition: 'right',
+            form: {
+                username: '',
+                password: ''
+            },
+            rules: {
+                username: [
+                    {required: true, message: '请输入用户名', trigger: 'blur'},
+                    // {validator: validateUsername, trigger: 'blur'}
+                ],
+                password: [
+                    {required: true, message: '请输入密码', trigger: 'blur'},
+                    // {validator: validatePassword, trigger: 'blur'}
+                ]
+            }
+        }
+    },
+    methods: {
+        // //校验用户名
+        // validateUsername(rule, value, callback) {
+        //     //用户名由字母（大小写）、数字、下划线和短横线组成，长度在4到16个字符之间
+        //     const pattern = /^[a-zA-Z0-9_-]{4,16}$/;
+        //     if (!pattern.test(value)) {
+        //         callback(new Error('用户名格式不正确'));
+        //     } else {
+        //         callback();
+        //     }
+        // },
+        // //校验密码
+        // validatePassword(rule, value, callback) {
+        //     //密码至少包含一个小写字母、一个大写字母和一个数字，长度至少为8个字符
+        //     const pattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[a-zA-Z\d]{8,}$/;
+        //     if (!pattern.test(value)) {
+        //         callback(new Error('密码格式不正确'));
+        //         } else {
+        //             callback();
+        //         }
+        // },
+
+        login() {
+            this.$refs["form"].validate((valid) => {
+                if(valid) {
+                    console.log("有效");
+                } else {
+                    console.log("无效");
+                }
+            })
+            // this.$refs["form"].validate((valid) => {
+            //     if (valid) {
+            //         console.log(this.form);
+            //         this.axios.post('http://localhost:2002/sso/test', this.form)
+            //         .then(res => {
+            //             console.log(res);
+            //             console.log("res.data.code" + res.data.code);
+            //             if (res.data.code == 0) {
+            //                 localStorage.setItem('username', res.data.username);
+            //                 this.$message({message: res.data.message, type: 'success'});
+            //                 this.$router.push('/home');
+            //             }
+            //         })
+            //         .catch(err => {
+            //             console.error(err);
+            //         });
+            //     } else {
+            //         console.error(this.form)
+            //     }
+            // })
+        }
+    }
+}
+</script>
+
+<style lang="scss">
+  .login {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      background: #409EFF;
+      .box-card {
+      width: 450px;
+      margin: 200px auto;
+      .el-card__header {
+          font-size: 34px;
+      }
+      .el-button {
+          width: 100%;
+          } 
+      }
+  }
+  
+</style>
+```
+
 登录校验进阶版
 
 如果要在输入框前都加必填星号，如下：
