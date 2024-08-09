@@ -697,3 +697,55 @@ module.exports = {
     }
 }
 ```
+实现支持enter键提交
+
+在使用 Element UI 的 el-form 表单中有两个输入框，并希望通过按 Enter 键实现提交功能，可以按照以下步骤进行设置：
+```
+<template>
+  <el-form :model="formData" @submit.native.prevent="submitForm">
+    <el-form-item label="用户名">
+      <el-input v-model="formData.username" @keyup.enter.native="submitForm"></el-input>
+    </el-form-item>
+    <el-form-item label="密码">
+      <el-input type="password" v-model="formData.password" @keyup.enter.native="submitForm"></el-input>
+    </el-form-item>
+    <el-form-item>
+      <el-button type="primary" @click="submitForm">提交</el-button>
+    </el-form-item>
+  </el-form>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      formData: {
+        username: '',
+        password: ''
+      }
+    };
+  },
+  methods: {
+    submitForm() {
+      // 提交表单逻辑
+      console.log('提交表单:', this.formData);
+      // 这里可以添加表单验证和 API 调用等逻辑
+    }
+  }
+};
+</script>
+
+```
+说明
+表单结构:
+使用 el-form 组件来创建表单，并通过 :model 属性绑定表单数据。
+每个输入框使用 el-input 组件，并通过 v-model 进行双向绑定。
+按 Enter 键提交:
+在每个 el-input 上添加 @keyup.enter.native="submitForm" 事件监听器。当用户在输入框中按下 Enter 键时，会调用 submitForm 方法。
+提交按钮:
+添加一个提交按钮，点击该按钮也会调用 submitForm 方法。
+防止表单默认提交:
+使用 @submit.native.prevent="submitForm" 在 el-form 上防止表单的默认提交行为。
+注意事项
+确保在 submitForm 方法中添加表单验证和 API 调用等逻辑，以处理用户输入。
+你可以根据需要进一步扩展功能，比如添加表单验证、错误处理等。
