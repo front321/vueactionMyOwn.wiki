@@ -43,7 +43,9 @@ D:\ceshi>npx vue create project-v2
 启动后项目默认是不会被自动打开的，所以才需要在工程里创建vue.config.js并添加相关配置，
 
 在工程里创建vue.config.js文件，
+
 ![image](https://user-images.githubusercontent.com/15632053/230080382-3ddb7acd-1ee2-46e6-b9e8-a28e64993877.png)
+
 文件内容如下：
 ```
 module.exports = {
